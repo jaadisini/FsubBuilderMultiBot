@@ -12,4 +12,4 @@ BOT_TOKEN = os.getenv("BOT_TOKEN", "8594970718:AAFdEWYFvlE_DQH7bMp0ioC8h6_aKnmiZ
 OWNER_ID = int(os.getenv("OWNER_ID", "1816904396"))
 DB_NAME = os.getenv("DB_NAME", "vip")
 DB_KEY = os.getenv("DB_KEY", "vip")
-FILE_KEY = os.getenv("FILE_KEY", "my_s3cr3t_k3y_@2024")
+FILE_KEY = os.getenv("FILE_KEY", "my_s3cr3t_k3y_@2024!")
